@@ -367,7 +367,7 @@ class App:
         if not messagebox.askyesno(
             "一键准备",
             "将自动下载 OpenCode CLI、ffmpeg，clone Lemo-Opuscar 仓库，并安装 "
-            "Node/Python/语音/音乐依赖。\n\n首次下载量约数百 MB，可能需要几分钟。是否继续？",
+            "Node/Python/语音/音乐依赖。\n\n首次下载量约 1.5–2 GB，视网络可能需要 10–30 分钟。是否继续？",
         ):
             return
         self.busy = True
