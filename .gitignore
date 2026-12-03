@@ -11,3 +11,6 @@ dist/
 taxi_sim/config.ini
 taxi_sim/taxi_sim.db
 taxi_sim/taxi_sim.db.bak_*
+
+# 由 Markdown 生成的 Excel（源文件是 ai/AI名称概念百科/*.md）
+ai/AI名称概念百科.xlsx
